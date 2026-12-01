@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joulukalenterit</title>
+  <style>
+    :root {
+      --bg-top: #0b192c;
+      --bg-bottom: #1e3e62;
+      --card-bg: rgba(255, 255, 255, 0.08);
+      --card-hover: rgba(255, 255, 255, 0.14);
+      --border: rgba(255, 255, 255, 0.18);
+      --text-main: #f8fafc;
+      --text-muted: #cbd5e1;
+      --accent: #fbbf24;
+      --accent-hover: #f59e0b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 3rem 1.25rem;
+      line-height: 1.5;
+    }
+
+    header {
+      text-align: center;
+      max-width: 680px;
+      margin-bottom: 2.75rem;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.6rem;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      width: 100%;
+      max-width: 960px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+      backdrop-filter: blur(8px);
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-4px);
+      background: var(--card-hover);
+      border-color: var(--accent);
+      outline: none;
+    }
+
+    .badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      background: rgba(251, 191, 36, 0.14);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .card h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .cta {
+      font-weight: 600;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .card:hover .cta {
+      color: var(--accent-hover);
+    }
+
+    footer {
+      margin-top: auto;
+      padding-top: 3.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Joulukalenterit</h1>
+    <p>Valitse alta oma joulukalenterisi ja avaa päivän luukku.</p>
+  </header>
+
+  <main class="grid">
+
+    <!-- KALENTERI 1 (Valmiina käytössä) -->
+    <a class="card" href="winter_geometry_workshop.html">
+      <div>
+        <span class="badge">Matematiikka</span>
+        <h2>Winter Geometry Workshop</h2>
+        <p>Talvinen geometrian työpaja – 24 luukkua oivalluksia ja pulmia.</p>
+      </div>
+      <span class="cta">Avaa kalenteri &rarr;</span>
+    </a>
+
+    <!--
+    LISÄÄ UUSI KALENTERI KOPIOIMALLA ALLA OLEVA LOHKO POIS KOMMENTEISTA:
+
+    <a class="card" href="toinen_kalenteri.html">
+      <div>
+        <span class="badge">Fysiikka</span>
+        <h2>Fysiikan joulukalenteri</h2>
+        <p>Päivittäinen ilmiö tai kokeellinen kysymys jouluaattoon asti.</p>
+      </div>
+      <span class="cta">Avaa kalenteri &rarr;</span>
+    </a>
+    -->
+
+  </main>
+
+  <footer>
+    JH-ScienceWorks
+  </footer>
+
+</body>
+</html>
